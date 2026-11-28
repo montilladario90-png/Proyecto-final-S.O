@@ -27,13 +27,13 @@ Preparar dos máquinas virtuales conectadas —una con escritorio y otra de cons
 | Nombre de la VM gráfica | `g01-grafica` |
 | Máquina virtual de consola | Debian 13.8 Trixie (referencia estable consultada) |
 | Nombre de la VM de consola | `g01-consola` |
-| Imagen base del Dockerfile | Ubuntu (`24.04` propuesta para Sprint 3) |
+| Imagen base del Dockerfile | Ubuntu (`24.04` propuesta para Sprint M.D. 3) |
 
 **Nota:** la presentación asigna las distribuciones, pero no obliga a utilizar estos números de versión. Las versiones de referencia fueron contrastadas con los anuncios oficiales; el número instalado se comprueba en cada VM con `cat /etc/os-release` y se anota en `plan/ficha-version.md`.
 
 ## 4. Cronograma y actividades
 
-### Sprint 0 — Arranque
+### Sprint M.D. 0 — Arranque
 **Cierre en Santander:** jueves 19 de noviembre de 2026, 11:55 p. m.  
 **Valor:** 0,3 puntos.
 
@@ -44,7 +44,7 @@ Preparar dos máquinas virtuales conectadas —una con escritorio y otra de cons
 
 **Responsables:** Luisa Fernanda Ortega y Darío Montilla Narváez.
 
-### Sprint 1 — Montaje
+### Sprint M.D. 1 — Montaje
 **Cierre en Santander:** jueves 26 de noviembre de 2026, 11:55 p. m.  
 **Valor:** 1,2 puntos.
 
@@ -60,7 +60,7 @@ Preparar dos máquinas virtuales conectadas —una con escritorio y otra de cons
 
 **Participación individual:** mínimo 2 commits propios por integrante, con mensajes descriptivos y fechas dentro del sprint.
 
-### Sprint 2 — Servicios
+### Sprint M.D. 2 — Servicios
 **Cierre en Santander:** jueves 10 de diciembre de 2026, 11:55 p. m.  
 **Valor:** 1,2 puntos.
 
@@ -78,7 +78,7 @@ Preparar dos máquinas virtuales conectadas —una con escritorio y otra de cons
 
 **Participación individual:** mínimo 2 commits propios por integrante, con mensajes descriptivos y fechas dentro del sprint.
 
-### Sprint 3 — Cierre
+### Sprint M.D. 3 — Cierre
 **Cierre en Santander:** jueves 17 de diciembre de 2026, 11:55 p. m.  
 **Valor:** 1,3 puntos.
 
@@ -120,9 +120,9 @@ Preparar dos máquinas virtuales conectadas —una con escritorio y otra de cons
 |---|---|---|
 | Repositorio público y carpeta `plan` | Estructura creada y visible en GitHub | [Repositorio público](https://github.com/montilladario90-png/Proyecto-final-S.O) |
 | Ficha de versiones | Versiones oficiales de referencia y comandos de comprobación documentados; falta contrastar la instalación local | [Ficha de versiones](plan/ficha-version.md) |
-| Sprint 1 — Montaje | Plan técnico, tablas de recursos, particionado, red y comandos documentados; la ejecución debe evidenciarse en las VM | [Documentación Sprint 1](../sprint-1/README.md) |
-| Sprint 2 — Servicios | Actividades y responsables definidos en el cronograma; evidencia técnica corresponde al sprint 2 | Se desarrollará según la fecha del curso |
-| Sprint 3 — Cierre | Actividades y responsables definidos en el cronograma; evidencia técnica corresponde al sprint 3 | Se desarrollará según la fecha del curso |
+| Sprint M.D. 1 — Montaje | Plan técnico, tablas de recursos, particionado, red y comandos documentados; la ejecución debe evidenciarse en las VM | [Documentación Sprint M.D. 1](../sprint-1/README.md) |
+| Sprint M.D. 2 — Servicios | Actividades y responsables definidos en el cronograma; evidencia técnica corresponde al Sprint M.D. 2 | Se desarrollará según la fecha del curso |
+| Sprint M.D. 3 — Cierre | Actividades y responsables definidos en el cronograma; evidencia técnica corresponde al Sprint M.D. 3 | Se desarrollará según la fecha del curso |
 | Sitio GitHub Pages | Enlace de Pages no configurado en esta documentación | Se configura desde Settings → Pages cuando el sitio esté listo |
 
 ---
