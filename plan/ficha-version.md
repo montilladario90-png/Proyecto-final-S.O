@@ -14,7 +14,7 @@
 |---|---|---|
 | VM con escritorio | Kubuntu | `g01-grafica` |
 | VM sin escritorio | Debian | `g01-consola` |
-| Imagen base Dockerfile | Ubuntu | Sprint 3 |
+| Imagen base Dockerfile | Ubuntu | Sprint M.D. 3 |
 
 La presentación del proyecto, página 11, asigna Kubuntu / Debian / Ubuntu al Grupo 1. No fija números de versión.
 
@@ -24,9 +24,9 @@ La presentación del proyecto, página 11, asigna Kubuntu / Debian / Ubuntu al G
 |---|---|---|---|---|
 | Kubuntu | 26.04.1 LTS | Resolute Raccoon | 27 de agosto de 2026 | [Anuncio oficial Kubuntu 26.04.1](https://kubuntu.org/news/kubuntu-26-04-1-bullet-proof-kde/) |
 | Debian | 13.8 estable | Trixie | 21 de noviembre de 2026 | [Anuncio oficial Debian 13.8](https://www.debian.org/News/2026/20261121) |
-| Ubuntu para Docker | Definir con la imagen base del Sprint 3 | Imagen oficial `ubuntu` | Se seleccionará al construir el Dockerfile | [Imagen oficial Ubuntu en Docker Hub](https://hub.docker.com/_/ubuntu) |
+| Ubuntu para Docker | Definir con la imagen base del Sprint M.D. 3 | Imagen oficial `ubuntu` | Se seleccionará al construir el Dockerfile | [Imagen oficial Ubuntu en Docker Hub](https://hub.docker.com/_/ubuntu) |
 
-**Recomendación para el grupo:** descargar la ISO de Kubuntu 26.04.1 LTS y la ISO netinst amd64 de Debian 13.8. Si el profesor entrega ISO específicas o exige otra versión, prevalece la indicada por el curso. La imagen Ubuntu no se instala como tercera VM en el Sprint 1.
+**Recomendación para el grupo:** descargar la ISO de Kubuntu 26.04.1 LTS y la ISO netinst amd64 de Debian 13.8. Si el profesor entrega ISO específicas o exige otra versión, prevalece la indicada por el curso. La imagen Ubuntu no se instala como tercera VM en el Sprint M.D. 1.
 
 ## 3. Referencia técnica de Kubuntu — VM gráfica
 
@@ -120,7 +120,7 @@ date
 | Modo de inicio | Consola multiusuario | Salida de `systemctl get-default` |
 | Fecha de comprobación | Hora del sistema | Salida de `date` |
 
-## 5. Referencia de Ubuntu para Docker — Sprint 3
+## 5. Referencia de Ubuntu para Docker — Sprint M.D. 3
 
 | Dato | Información |
 |---|---|
@@ -129,7 +129,7 @@ date
 | Repositorio | Docker Hub — Official Image |
 | Etiqueta propuesta para fijar reproducibilidad | `24.04` (LTS) |
 | Arquitectura | Seleccionada por la plataforma del host, verificar con inspect |
-| Momento de uso | Sprint 3, al construir y publicar el Dockerfile |
+| Momento de uso | Sprint M.D. 3, al construir y publicar el Dockerfile |
 
 La etiqueta `24.04` es una sugerencia estable para que el Dockerfile no dependa de una etiqueta móvil como `latest`. Confirma que el docente no haya asignado otra etiqueta antes de usarla.
 
@@ -142,7 +142,7 @@ docker image inspect ubuntu:24.04 --format '{{json .RepoDigests}}'
 date
 ```
 
-## 6. Requisitos de instalación y recursos del Sprint 1
+## 6. Requisitos de instalación y recursos del Sprint M.D. 1
 
 | Elemento | Kubuntu — `g01-grafica` | Debian — `g01-consola` |
 |---|---:|---:|
@@ -207,14 +207,14 @@ apt --version | tee -a ~/verificacion-versiones.txt
 | Arquitectura y KDE Plasma | `uname -m`, `plasmashell --version`, `date` | Luisa Fernanda Ortega |
 | Versión y kernel de Debian | `cat /etc/os-release`, `uname -r`, `date` | Darío Montilla Narváez |
 | Arquitectura y APT de Debian | `uname -m`, `apt --version`, `date` | Darío Montilla Narváez |
-| Imagen Ubuntu Docker | `docker image inspect ubuntu:24.04`, `date` | Darío Montilla Narváez, Sprint 3 |
+| Imagen Ubuntu Docker | `docker image inspect ubuntu:24.04`, `date` | Darío Montilla Narváez, Sprint M.D. 3 |
 
 ## 9. Observaciones para el grupo
 
 - Si la ISO instalada no coincide con la versión de referencia, registrar el número que muestre `/etc/os-release` y explicar la diferencia.
 - Si se actualiza el kernel tras instalar, registrar el kernel que devuelva `uname -r`; no copiar el kernel de las notas de publicación como si fuera el que está ejecutándose.
 - Si se instala Debian con otro medio netinst/DVD, el número de versión se determina después de aplicar las actualizaciones disponibles.
-- La versión de la imagen Docker se registra cuando se descargue la imagen en el Sprint 3, no en este Sprint 1.
+- La versión de la imagen Docker se registra cuando se descargue la imagen en el Sprint M.D. 3, no en este Sprint M.D. 1.
 
 ## 10. Fuentes oficiales consultadas
 
