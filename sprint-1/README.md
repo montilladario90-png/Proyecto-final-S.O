@@ -1,4 +1,4 @@
-# Sprint 1 — Montaje: dos máquinas virtuales y su red
+# Sprint M.D. 1 — Montaje: dos máquinas virtuales y su red
 
 **Asignatura:** Sistemas Operativos 750001C  
 **Programa:** Tecnología en Desarrollo de Software — Universidad del Valle  
@@ -10,7 +10,7 @@
 
 > **Base técnica del documento:** contiene las versiones oficiales de referencia, requisitos del docente, valores recomendados de VirtualBox, particiones, direcciones propuestas, comandos y criterios de aceptación. Los resultados que dependen de ejecutar las máquinas se expresan como resultados esperados y no como pruebas ya realizadas.
 
-## 1. Objetivo del Sprint 1
+## 1. Objetivo del Sprint M.D. 1
 
 Instalar y preparar las dos máquinas virtuales asignadas al Grupo 1, configurar la comunicación de red entre ellas, comprobar el acceso SSH desde la máquina gráfica hacia la máquina de consola y guardar una instantánea de cada máquina con el nombre exacto `instalacion-limpia`.
 
@@ -20,7 +20,7 @@ Instalar y preparar las dos máquinas virtuales asignadas al Grupo 1, configurar
 |---|---|---|---|
 | Linux con escritorio | Kubuntu 26.04.1 LTS (ISO oficial disponible) | `g01-grafica` | Dos navegadores, dos editores y equipo desde el que se inicia SSH |
 | Linux sin escritorio | Debian 13.8 “Trixie” (publicación estable vigente) | `g01-consola` | Equipo de consola, destino de ping y servidor SSH |
-| Imagen base Docker | Ubuntu | No aplica en este sprint | Se utilizará en el Sprint 3 |
+| Imagen base Docker | Ubuntu | No aplica en este sprint | Se utilizará en el Sprint M.D. 3 |
 
 La tabla de asignaciones del proyecto indica las familias de distribución Kubuntu, Debian y Ubuntu para el Grupo 1, sin fijar números de versión. Para documentar una referencia vigente se toma Kubuntu 26.04.1 LTS (publicado el 27 de agosto de 2026) y Debian 13.8 Trixie (publicado el 21 de noviembre de 2026). Estas son versiones oficiales disponibles a la fecha de esta documentación; no se declara que ya estén instaladas. La imagen Ubuntu se utilizará más adelante en el Dockerfile; no es una tercera máquina virtual de este sprint.
 
@@ -430,7 +430,7 @@ exit
 
 Resultado esperado: la sesión remota muestra el usuario y el nombre de la VM Debian; al escribir `exit`, se regresa a la terminal de Kubuntu.
 
-**Alcance:** en este sprint se debe demostrar el acceso SSH. La configuración de llaves para entrar sin contraseña corresponde al Sprint 2 de acuerdo con la presentación.
+**Alcance:** en este sprint se debe demostrar el acceso SSH. La configuración de llaves para entrar sin contraseña corresponde al Sprint M.D. 2 de acuerdo con la presentación.
 
 ### 6.5 Criterios de aceptación de conectividad
 
@@ -469,11 +469,11 @@ El proyecto exige guardar **una instantánea por cada VM**, ambas con el nombre 
 
 VirtualBox registra automáticamente la fecha y hora de creación. Conserva una captura del árbol de instantáneas de cada VM como evidencia; no escribas una fecha manual como si fuera la fecha real de creación.
 
-## 8. Código de verificación del Sprint 1
+## 8. Código de verificación del Sprint M.D. 1
 
 La presentación indica que el código del sprint se publica 48 horas antes, que es una cadena corta y no un programa, y que debe guardarse en un archivo llamado `codigo_sprint1.txt` en **las dos máquinas virtuales**. El archivo debe mostrarse con `cat` y `date`.
 
-No hay un código universal en la presentación. Se debe copiar literalmente el que publique el docente para el Sprint 1.
+No hay un código universal en la presentación. Se debe copiar literalmente el que publique el docente para el Sprint M.D. 1.
 
 En cada VM, después de recibir el código:
 
@@ -492,14 +492,14 @@ date
 
 | Máquina | Ruta del archivo | Contenido | Comprobación exigida |
 |---|---|---|---|
-| Kubuntu — `g01-grafica` | `~/codigo_sprint1.txt` | Cadena literal publicada por el docente para el Sprint 1 | Ejecutar `cat ~/codigo_sprint1.txt` y luego `date` |
+| Kubuntu — `g01-grafica` | `~/codigo_sprint1.txt` | Cadena literal publicada por el docente para el Sprint M.D. 1 | Ejecutar `cat ~/codigo_sprint1.txt` y luego `date` |
 | Debian — `g01-consola` | `~/codigo_sprint1.txt` | La misma cadena literal publicada por el docente | Ejecutar `cat ~/codigo_sprint1.txt` y luego `date` |
 
 La cadena de verificación es una instrucción específica que el docente publica 48 horas antes del cierre. No existe un valor universal que se pueda deducir de la presentación; se debe copiar sin modificar desde el anuncio oficial del curso. No uses una palabra inventada como si fuera el código oficial.
 
 ## 9. Organización de los cinco puntos de evidencia
 
-La página del Sprint 1 debe incluir una captura por punto, los comandos correspondientes y el video. Para organizar el contenido, se propone esta distribución de los cinco puntos:
+La página del Sprint M.D. 1 debe incluir una captura por punto, los comandos correspondientes y el video. Para organizar el contenido, se propone esta distribución de los cinco puntos:
 
 | Punto | Contenido que se debe demostrar | Comandos / comprobaciones | Evidencia que se debe adjuntar |
 |---:|---|---|---|
@@ -552,7 +552,7 @@ La siguiente tabla retoma la organización propuesta en el plan de trabajo del g
 
 ### 11.1 Commits obligatorios
 
-Cada integrante debe realizar como mínimo **dos commits propios durante el Sprint 1**, usando su propia cuenta de GitHub. Los mensajes deben describir el cambio que realmente subió cada persona.
+Cada integrante debe realizar como mínimo **dos commits propios durante el Sprint M.D. 1**, usando su propia cuenta de GitHub. Los mensajes deben describir el cambio que realmente subió cada persona.
 
 | Integrante | Primer commit sugerido | Segundo commit sugerido | Cantidad exigida |
 |---|---|---|---:|
@@ -561,7 +561,7 @@ Cada integrante debe realizar como mínimo **dos commits propios durante el Spri
 
 Los mensajes son ejemplos y se deben adaptar a los archivos que cada persona suba realmente. Luisa debe aceptar la invitación al repositorio y utilizar su propia cuenta para que GitHub atribuya correctamente sus commits.
 
-## 12. Criterios de aceptación del Sprint 1
+## 12. Criterios de aceptación del Sprint M.D. 1
 
 | N.º | Requisito solicitado | Configuración / evidencia con la que se demuestra |
 |---:|---|---|
@@ -579,7 +579,7 @@ Los mensajes son ejemplos y se deben adaptar a los archivos que cada persona sub
 | 12 | SSH Kubuntu → Debian | Sesión remota funcional con el usuario de Debian |
 | 13 | Instantánea Kubuntu | Snapshot llamado `instalacion-limpia` |
 | 14 | Instantánea Debian | Snapshot llamado `instalacion-limpia` |
-| 15 | Archivo del código Sprint 1 en ambas VM | `cat ~/codigo_sprint1.txt` y `date` muestran el texto oficial |
+| 15 | Archivo del código Sprint M.D. 1 en ambas VM | `cat ~/codigo_sprint1.txt` y `date` muestran el texto oficial |
 | 16 | Página con cinco puntos documentados | Cinco apartados, una captura por punto y comandos |
 | 17 | Video continuo de tres minutos | Video con ambos integrantes visibles |
 | 18 | Commits individuales | Dos commits propios de Luisa y dos de Darío dentro del sprint |
@@ -602,15 +602,15 @@ Para documentar cualquier incidencia, escribe el mensaje exacto del sistema, el 
 
 ## 14. Conclusión técnica del montaje propuesto
 
-El diseño del Sprint 1 define dos máquinas virtuales independientes y conectadas: Kubuntu para las actividades gráficas y Debian para la administración por consola. La configuración de Debian respeta los 25 GB y las 2 CPU solicitadas; el diseño incluye el particionado manual requerido, los dos navegadores y dos editores de Kubuntu, las herramientas de Debian y un esquema de red con NAT más Host-only. Las direcciones privadas sugeridas son `192.168.56.10/24` para Kubuntu y `192.168.56.20/24` para Debian. El montaje se considerará técnicamente aceptado cuando ambas VM arranquen, las particiones se verifiquen con `lsblk` y `findmnt`, la comunicación funcione mediante ping y SSH y existan las dos instantáneas llamadas `instalacion-limpia`.
+El diseño del Sprint M.D. 1 define dos máquinas virtuales independientes y conectadas: Kubuntu para las actividades gráficas y Debian para la administración por consola. La configuración de Debian respeta los 25 GB y las 2 CPU solicitadas; el diseño incluye el particionado manual requerido, los dos navegadores y dos editores de Kubuntu, las herramientas de Debian y un esquema de red con NAT más Host-only. Las direcciones privadas sugeridas son `192.168.56.10/24` para Kubuntu y `192.168.56.20/24` para Debian. El montaje se considerará técnicamente aceptado cuando ambas VM arranquen, las particiones se verifiquen con `lsblk` y `findmnt`, la comunicación funcione mediante ping y SSH y existan las dos instantáneas llamadas `instalacion-limpia`.
 
 ---
 
 ## Referencia de la consigna
 
 Presentación **Proyecto Final — Dos máquinas virtuales, Docker y Kubernetes**, Sistemas Operativos 750001C, Universidad del Valle, semestre 2026-2:
-- Página 3: cronograma y fecha de cierre del Sprint 1.
-- Página 4: entregables del Sprint 1.
+- Página 3: cronograma y fecha de cierre del Sprint M.D. 1.
+- Página 4: entregables del Sprint M.D. 1.
 - Página 5: Kubuntu, Debian, particiones, herramientas, NAT, Host-only, ping, SSH e instantáneas.
 - Página 10: requisitos de capturas, video, código del sprint y commits.
 - Página 11: asignación de distribuciones del Grupo 1.
