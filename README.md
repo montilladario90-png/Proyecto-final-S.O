@@ -14,6 +14,9 @@
 | VM de consola (`g01-consola`) | Debian 13.8 Trixie (referencia estable) |
 | Imagen base del Dockerfile | Ubuntu 24.04 (propuesta para Sprint 3) |
 
+## Sprint 0 — Arranque
+- [Desarrollo completo del Sprint 0](sprint-0/README.md)
+
 ## Documentos del Sprint 0
 - [Plan de trabajo](plan/plan-de-trabajo.md)
 - [Ficha de verificación de versiones](plan/ficha-version.md)
@@ -29,3 +32,10 @@
 - [Script de consola Bash para Debian](scripts/contar-archivos.sh)
 
 > El Sprint 2 desarrolla la administración de usuarios y permisos, firewall, acceso SSH mediante llaves, scripts Bash, gestión de procesos y Docker Engine. Las pruebas, capturas y video deben completarse con evidencias obtenidas en las máquinas virtuales del grupo.
+
+## Sprint 3 — Cierre: Docker Hub y Kubernetes
+- [Desarrollo completo del Sprint 3](sprint-3/README.md)
+- [Dockerfile basado en Ubuntu](Dockerfile)
+- [Manifiesto Kubernetes de dos réplicas](kubernetes/deployment.yaml)
+
+> El Sprint 3 incluye la construcción y publicación de la imagen, pruebas de contenedores, Minikube, despliegue, escalado y cierre del sitio. Reemplazar el usuario de Docker Hub en los ejemplos y ejecutar todas las pruebas antes de declararlas completadas.
