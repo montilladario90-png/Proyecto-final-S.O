@@ -1,4 +1,4 @@
-# Sprint 3 · Cierre: Docker Hub, Kubernetes y sitio completo
+# Sprint M.D. 3 · Cierre: Docker Hub, Kubernetes y sitio completo
 
 **Proyecto Final — Sistemas Operativos 750001C**  
 **Universidad del Valle · Tecnología en Desarrollo de Software · 2026-2**  
@@ -8,7 +8,7 @@
 
 > La presentación oficial, páginas 7 y 8, exige Dockerfile, contenedor, publicación y recuperación de la imagen desde Docker Hub, Kubernetes con Minikube (3 GB, sin sudo), dos réplicas, pruebas con exec, escalado y eliminación de un pod, además de completar el sitio web. Los comandos de esta guía son pasos para realizar y comprobar el trabajo; las capturas y resultados deben obtenerse en las VM del grupo.
 
-## 1. Objetivo del Sprint 3
+## 1. Objetivo del Sprint M.D. 3
 
 Construir una imagen Docker basada en Ubuntu, ejecutar y administrar un contenedor, publicar la imagen en Docker Hub, eliminar la copia local y descargarla nuevamente. Luego desplegar la imagen en Kubernetes usando Minikube, configurar dos réplicas, ingresar a un pod con `exec`, escalar el despliegue y eliminar un pod. Finalmente completar el sitio web con todos los componentes mínimos solicitados.
 
@@ -252,7 +252,7 @@ Cada integrante debe redactar un párrafo propio que describa qué implementó, 
 - **Luisa Fernanda Ortega:** completar su conclusión individual sobre las tareas que efectivamente realizó, incluyendo el entorno gráfico, el script y su participación en Docker/Kubernetes o el sitio.
 - **Darío Montilla Narváez:** completar su conclusión individual sobre las tareas que efectivamente realizó, incluyendo Debian, administración, contenedores y Kubernetes.
 
-## 10. Evidencias y entrega del Sprint 3
+## 10. Evidencias y entrega del Sprint M.D. 3
 
 La presentación del proyecto exige:
 
@@ -278,7 +278,7 @@ La presentación del proyecto exige:
 
 Las capturas deben ser originales y sin edición. Incluir prompt y `date` según las reglas generales del proyecto.
 
-## 11. Checklist del Sprint 3
+## 11. Checklist del Sprint M.D. 3
 
 - [ ] Dockerfile basado en Ubuntu y con instrucciones comentadas.
 - [ ] Git, curl, editor y compilador instalados en la imagen.
@@ -297,7 +297,7 @@ Las capturas deben ser originales y sin edición. Incluir prompt y `date` según
 - [ ] Conclusiones individuales de ambos integrantes.
 - [ ] Declaración de uso de IA y enlace al repositorio.
 - [ ] Capturas originales y video continuo de cinco minutos.
-- [ ] Dos commits propios de cada integrante durante el Sprint 3.
+- [ ] Dos commits propios de cada integrante durante el Sprint M.D. 3.
 
 ## 12. Fuentes oficiales
 
