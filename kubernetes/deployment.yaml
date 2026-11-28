@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: grupo1-so
+  labels:
+    app: grupo1-so
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: grupo1-so
+  template:
+    metadata:
+      labels:
+        app: grupo1-so
+    spec:
+      containers:
+        - name: entorno-so
+          # Reemplazar por la imagen publicada en Docker Hub.
+          image: DOCKERHUB_USUARIO/grupo1-so:1.0
+          imagePullPolicy: IfNotPresent
+          command: ["sleep", "infinity"]
+          resources:
+            requests:
+              cpu: 100m
+              memory: 64Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
