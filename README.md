@@ -41,6 +41,8 @@
 > El Sprint M.D. 3 incluye la construcción y publicación de la imagen, pruebas de contenedores, Minikube, despliegue, escalado y cierre del sitio. Reemplazar el usuario de Docker Hub en los ejemplos y ejecutar todas las pruebas antes de declararlas completadas.
 
 ## Página web editable
-- [Abrir el sitio principal](index.html)
+- **[VISITAR PÁGINA WEB DEL GRUPO 1](https://montilladadario90-png.github.io/Proyecto-final-S.O/)**
+
+Dirección directa de GitHub Pages: https://montilladadario90-png.github.io/Proyecto-final-S.O/
 
 La página incluye controles de edición. Pulsa **Editar página** para activar la edición directa de títulos y textos; luego pulsa **Guardar** para conservar los cambios en ese navegador. Usa **Descargar HTML** para exportar una copia con los cambios. Para publicar esa copia, reemplaza `index.html` en este repositorio desde GitHub y confirma los cambios con un commit. **Restaurar** elimina la copia local guardada y vuelve al contenido publicado.
