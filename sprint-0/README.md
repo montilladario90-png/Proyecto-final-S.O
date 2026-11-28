@@ -1,11 +1,11 @@
-# Sprint 0 · Arranque y planificación
+# Sprint M.D. 0 · Arranque y planificación
 
 **Proyecto Final — Sistemas Operativos 750001C**  
 **Universidad del Valle · Tecnología en Desarrollo de Software · 2026-2**  
 **Grupo 1:** Luisa Fernanda Ortega y Darío Montilla Narváez  
 **Sede de referencia:** Santander de Quilichao
 
-> Este documento organiza los entregables que exige la presentación del proyecto para Sprint 0. El repositorio y los documentos de planificación están creados. Los datos de instalación y las evidencias deben completarse con información obtenida directamente de las máquinas del grupo.
+> Este documento organiza los entregables que exige la presentación del proyecto para Sprint M.D. 0. El repositorio y los documentos de planificación están creados. Los datos de instalación y las evidencias deben completarse con información obtenida directamente de las máquinas del grupo.
 
 ## 1. Objetivo del sprint
 
@@ -84,7 +84,7 @@ El documento [ficha-version.md](../plan/ficha-version.md) separa las distribucio
 |---|---|---|
 | VM gráfica | Kubuntu | 26.04.1 LTS (referencia) |
 | VM consola | Debian | 13.8 Trixie (referencia) |
-| Imagen base Docker | Ubuntu | Ubuntu 24.04 propuesta para Sprint 3 |
+| Imagen base Docker | Ubuntu | Ubuntu 24.04 propuesta para Sprint M.D. 3 |
 
 La presentación asigna las distribuciones, no fija necesariamente estos números de versión. Para verificar las versiones instaladas se ejecuta en cada VM:
 
@@ -101,10 +101,10 @@ En Kubuntu también se consulta Plasma con `plasmashell --version`; en Debian se
 
 | Etapa | Actividad principal | Cierre en Santander | Valor |
 |---|---|---|---:|
-| Sprint 0 · Arranque | Repositorio, plan y ficha | Jueves 19 de noviembre | 0,3 |
-| Sprint 1 · Montaje | Dos VM, red, SSH e instantánea | Jueves 26 de noviembre | 1,2 |
-| Sprint 2 · Servicios | Usuarios, firewall, scripts, procesos y Docker | Jueves 10 de diciembre | 1,2 |
-| Sprint 3 · Cierre | Dockerfile, contenedor, Docker Hub, Kubernetes y sitio | Jueves 17 de diciembre | 1,3 |
+| Sprint M.D. 0 · Arranque | Repositorio, plan y ficha | Jueves 19 de noviembre | 0,3 |
+| Sprint M.D. 1 · Montaje | Dos VM, red, SSH e instantánea | Jueves 26 de noviembre | 1,2 |
+| Sprint M.D. 2 · Servicios | Usuarios, firewall, scripts, procesos y Docker | Jueves 10 de diciembre | 1,2 |
+| Sprint M.D. 3 · Cierre | Dockerfile, contenedor, Docker Hub, Kubernetes y sitio | Jueves 17 de diciembre | 1,3 |
 | Sustentación | Presentación y prueba individual | Viernes 18 de diciembre | 1,0 |
 | **Total** | | | **5,0** |
 
@@ -120,7 +120,7 @@ Las fechas corresponden a la ruta del curso para Santander de Quilichao. La pres
 6. Se permite IA como apoyo para aprender comandos, comprender errores y construir el sitio; no para producir evidencias ni redactar las explicaciones de los resultados. Su uso debe declararse.
 7. Registrar errores, soluciones, versiones y resultados reales. No inventar evidencias.
 
-## 8. Entregables de Sprint 0
+## 8. Entregables de Sprint M.D. 0
 
 - [x] Repositorio público creado en GitHub.
 - [x] Carpeta `plan` creada.
@@ -129,7 +129,7 @@ Las fechas corresponden a la ruta del curso para Santander de Quilichao. La pres
 - [x] Integrantes y combinación de distribuciones documentados.
 - [ ] Contrastar las versiones instaladas con `/etc/os-release` en ambas VM cuando estén instaladas.
 - [ ] Registrar los datos reales de kernel, arquitectura y fecha en la ficha.
-- [ ] Confirmar que ambos integrantes realizaron sus commits personales de Sprint 0.
+- [ ] Confirmar que ambos integrantes realizaron sus commits personales de Sprint M.D. 0.
 
 ## 9. Enlaces del sprint
 
