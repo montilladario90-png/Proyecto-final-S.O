@@ -1,4 +1,4 @@
-# Sprint 2 · Servicios, seguridad, scripts, procesos y Docker
+# Sprint M.D. 2 · Servicios, seguridad, scripts, procesos y Docker
 
 **Proyecto Final de Sistemas Operativos 750001C · Universidad del Valle · 2026-2**  
 **Grupo 1:** Kubuntu en `g01-grafica` y Debian en `g01-consola`.
@@ -257,7 +257,7 @@ docker run hello-world
 
 ## Evidencias y entrega
 
-La presentación del proyecto establece para Sprint 2: **una página con ocho puntos, capturas, comandos y video de cuatro minutos; los dos scripts deben estar en el repositorio y cada integrante debe realizar al menos dos commits durante el sprint.**
+La presentación del proyecto establece para Sprint M.D. 2: **una página con ocho puntos, capturas, comandos y video de cuatro minutos; los dos scripts deben estar en el repositorio y cada integrante debe realizar al menos dos commits durante el sprint.**
 
 ### Capturas exigidas
 
@@ -281,7 +281,7 @@ Cada captura debe ser original, sin recortes ni ediciones, mostrar el prompt y e
 
 ### Commits individuales
 
-Cada integrante debe realizar **dos commits propios como mínimo** durante el Sprint 2, desde su cuenta de GitHub y con mensajes que describan los cambios. Los commits hechos por una sola cuenta no sustituyen la participación individual del otro integrante.
+Cada integrante debe realizar **dos commits propios como mínimo** durante el Sprint M.D. 2, desde su cuenta de GitHub y con mensajes que describan los cambios. Los commits hechos por una sola cuenta no sustituyen la participación individual del otro integrante.
 
 ### Código oficial del sprint
 
