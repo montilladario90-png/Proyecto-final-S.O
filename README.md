@@ -12,33 +12,33 @@
 |---|---|
 | VM gráfica (`g01-grafica`) | Kubuntu 26.04.1 LTS (referencia) |
 | VM de consola (`g01-consola`) | Debian 13.8 Trixie (referencia estable) |
-| Imagen base del Dockerfile | Ubuntu 24.04 (propuesta para Sprint 3) |
+| Imagen base del Dockerfile | Ubuntu 24.04 (propuesta para Sprint M.D. 3) |
 
-## Sprint 0 — Arranque
-- [Desarrollo completo del Sprint 0](sprint-0/README.md)
+## Sprint M.D. 0 — Arranque
+- [Desarrollo completo del Sprint M.D. 0](sprint-0/README.md)
 
-## Documentos del Sprint 0
+## Documentos del Sprint M.D. 0
 - [Plan de trabajo](plan/plan-de-trabajo.md)
 - [Ficha de verificación de versiones](plan/ficha-version.md)
 
-## Sprint 1 — Montaje
-- [Desarrollo completo del Sprint 1](sprint-1/README.md)
+## Sprint M.D. 1 — Montaje
+- [Desarrollo completo del Sprint M.D. 1](sprint-1/README.md)
 
 > Las versiones de referencia están contrastadas con los anuncios oficiales. La versión instalada se comprueba en cada VM con `cat /etc/os-release` y se registra en [la ficha de versiones](plan/ficha-version.md).
 
-## Sprint 2 — Servicios: usuarios, seguridad, scripts, procesos y Docker
-- [Desarrollo completo del Sprint 2](sprint-2/README.md)
+## Sprint M.D. 2 — Servicios: usuarios, seguridad, scripts, procesos y Docker
+- [Desarrollo completo del Sprint M.D. 2](sprint-2/README.md)
 - [Script gráfico Bash para Kubuntu](scripts/resumen-sistema.sh)
 - [Script de consola Bash para Debian](scripts/contar-archivos.sh)
 
-> El Sprint 2 desarrolla la administración de usuarios y permisos, firewall, acceso SSH mediante llaves, scripts Bash, gestión de procesos y Docker Engine. Las pruebas, capturas y video deben completarse con evidencias obtenidas en las máquinas virtuales del grupo.
+> El Sprint M.D. 2 desarrolla la administración de usuarios y permisos, firewall, acceso SSH mediante llaves, scripts Bash, gestión de procesos y Docker Engine. Las pruebas, capturas y video deben completarse con evidencias obtenidas en las máquinas virtuales del grupo.
 
-## Sprint 3 — Cierre: Docker Hub y Kubernetes
-- [Desarrollo completo del Sprint 3](sprint-3/README.md)
+## Sprint M.D. 3 — Cierre: Docker Hub y Kubernetes
+- [Desarrollo completo del Sprint M.D. 3](sprint-3/README.md)
 - [Dockerfile basado en Ubuntu](Dockerfile)
 - [Manifiesto Kubernetes de dos réplicas](kubernetes/deployment.yaml)
 
-> El Sprint 3 incluye la construcción y publicación de la imagen, pruebas de contenedores, Minikube, despliegue, escalado y cierre del sitio. Reemplazar el usuario de Docker Hub en los ejemplos y ejecutar todas las pruebas antes de declararlas completadas.
+> El Sprint M.D. 3 incluye la construcción y publicación de la imagen, pruebas de contenedores, Minikube, despliegue, escalado y cierre del sitio. Reemplazar el usuario de Docker Hub en los ejemplos y ejecutar todas las pruebas antes de declararlas completadas.
 
 ## Página web editable
 - [Abrir el sitio principal](index.html)
