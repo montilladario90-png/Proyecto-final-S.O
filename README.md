@@ -46,3 +46,7 @@
 Dirección directa de GitHub Pages: https://montilladario90-png.github.io/Proyecto-final-S.O/
 
 La página incluye controles de edición. Pulsa **Editar página** para activar la edición directa de títulos y textos; luego pulsa **Guardar** para conservar los cambios en ese navegador. Usa **Descargar HTML** para exportar una copia con los cambios. Para publicar esa copia, reemplaza `index.html` en este repositorio desde GitHub y confirma los cambios con un commit. **Restaurar** elimina la copia local guardada y vuelve al contenido publicado.
+
+## Evidencias
+- [Registro fotográfico y evidencias del proyecto](evidencias/README.md)
+- [Ver sección Evidencias en la página web](index.html#evidencias)
