@@ -3,9 +3,9 @@
 **Proyecto Final — Sistemas Operativos · Universidad del Valle · 2026-2**  
 **Integrantes:** Luisa Fernanda Ortega y Darío Montilla Narváez
 
-## Registro fotográfico recibido
+## Galería fotográfica incorporada
 
-El 30 de noviembre de 2026 se recibieron cinco fotografías del entorno Debian abierto en Oracle VirtualBox. Se registran aquí sus descripciones y los nombres previstos para incorporarlas al repositorio:
+El 30 de noviembre de 2026 se recibieron seis imágenes de las máquinas virtuales Debian y Kubuntu. Se incorporó una galería visual que reúne todas las fotografías:
 
 | N.º | Evidencia | Nombre de archivo previsto |
 |---:|---|---|
@@ -13,9 +13,10 @@ El 30 de noviembre de 2026 se recibieron cinco fotografías del entorno Debian a
 | 2 | Calculadora abierta en Debian | `02-calculadora.jpg` |
 | 3 | Escritorio Debian en ejecución | `03-escritorio.jpg` |
 | 4 | Centro de software de Debian | `04-centro-software.jpg` |
-| 5 | Administrador de archivos de Debian | `05-administrador-archivos.jpg` |
+| 5 | Administrador de archivos de Debian | Incluida en la galería |
+| 6 | Instalador de Kubuntu 26.04 LTS | Incluida en la galería |
 
-**Estado de los archivos:** las cinco fotografías fueron adjuntadas en la conversación, pero sus archivos binarios todavía no se encuentran incorporados a esta carpeta del repositorio. La página principal muestra el registro y la descripción de cada una; para que las imágenes se visualicen públicamente desde GitHub Pages, deben subirse con los nombres indicados.
+**Archivo publicado:** [galeria-evidencias.jpg](galeria-evidencias.jpg). Contiene las seis fotografías recibidas en una composición de contacto para visualizarlas desde GitHub Pages.
 
 ## Evidencias de terminal pendientes
 
