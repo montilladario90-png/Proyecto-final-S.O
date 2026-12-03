@@ -621,3 +621,27 @@ Presentación **Proyecto Final — Dos máquinas virtuales, Docker y Kubernetes*
 - Debian, publicación oficial de Debian 13.8 (21 de noviembre de 2026): https://www.debian.org/News/2026/20261121
 - Oracle VirtualBox 7.2, documentación de redes Host-only y servidor DHCP: https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/networkingdetails.html
 
+
+## Evidencias fotográficas de las máquinas virtuales
+
+Se incorporan las capturas del administrador de Oracle VirtualBox correspondientes a las dos máquinas virtuales del Grupo 1:
+
+### Debian 13 Trixie (64-bit)
+
+- Memoria base: 2000 MB.
+- Procesadores: 2.
+- Disco virtual: 25,38 GB.
+- Red: Adaptador 1 Intel PRO/1000 MT Desktop (NAT).
+
+![Configuración de la máquina virtual Debian](imagenes/01-virtualbox-debian.webp)
+
+### Kubuntu 25.04 (Plucky Puffin) (64-bit)
+
+- Memoria base: 4000 MB.
+- Procesadores: 2.
+- Disco virtual: 30,00 GB.
+- Red: Adaptador 1 Intel PRO/1000 MT Desktop (NAT).
+
+![Configuración de la máquina virtual Kubuntu](imagenes/02-virtualbox-kubuntu.webp)
+
+> Estas capturas documentan la configuración visible en VirtualBox. La conectividad Host-only, las pruebas de ping y SSH y las demás verificaciones deben documentarse con sus respectivas evidencias cuando se ejecuten.
