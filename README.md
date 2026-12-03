@@ -43,8 +43,6 @@
 ## Página web editable
 - **[VISITAR PÁGINA WEB DEL GRUPO 1](https://montilladario90-png.github.io/Proyecto-final-S.O/)**
 
-Dirección directa de GitHub Pages: https://montilladario90-png.github.io/Proyecto-final-S.O/
-
 La página incluye controles de edición. Pulsa **Editar página** para activar la edición directa de títulos y textos; luego pulsa **Guardar** para conservar los cambios en ese navegador. Usa **Descargar HTML** para exportar una copia con los cambios. Para publicar esa copia, reemplaza `index.html` en este repositorio desde GitHub y confirma los cambios con un commit. **Restaurar** elimina la copia local guardada y vuelve al contenido publicado.
 
 ## Evidencias
