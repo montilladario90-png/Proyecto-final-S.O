@@ -645,3 +645,18 @@ Se incorporan las capturas del administrador de Oracle VirtualBox correspondient
 ![Configuración de la máquina virtual Kubuntu](imagenes/02-virtualbox-kubuntu.webp)
 
 > Estas capturas documentan la configuración visible en VirtualBox. La conectividad Host-only, las pruebas de ping y SSH y las demás verificaciones deben documentarse con sus respectivas evidencias cuando se ejecuten.
+
+
+## Evidencias fotográficas de diagnóstico — Debian 13.8
+
+Las cinco capturas originales de esta revisión se organizan en `sprint-1/evidencias/`. Se conservan en formato JPEG y resolución original:
+
+| Archivo | Evidencia |
+|---|---|
+| `01-debian-version-sistema.jpg` | Debian GNU/Linux 13.8 (Trixie), hostname y kernel |
+| `02-debian-particiones-iniciales.jpg` | Información de particiones y swap |
+| `03-debian-montajes-findmnt.jpg` | Salida del comando `findmnt` |
+| `04-debian-red-nat.jpg` | Interfaz de red y ruta NAT |
+| `05-debian-wget.jpg` | GNU Wget 1.25.0 |
+
+Las capturas documentan únicamente lo visible en cada terminal. No demuestran todavía que estén creadas las particiones independientes `/home` y `/var`, que exista el adaptador Host-only ni que SSH y los demás paquetes estén configurados.
