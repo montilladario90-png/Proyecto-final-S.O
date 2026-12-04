@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sprint 2 del Proyecto Final de Sistemas Operativos, Grupo 1.">
+<title>Sprint 2 · Servicios | Grupo 1</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121b2e;--panel2:#17243a;--ink:#eef3ff;--muted:#aab7cf;--line:#2b3956;--mint:#73e0bd;--blue:#8ab4ff;--yellow:#f5ca72}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,#20385a 0,transparent 34rem),var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--blue)}.wrap{max-width:1120px;margin:auto;padding:28px 22px 80px}.top{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:30px}.brand{font-weight:800;letter-spacing:.03em}.nav{display:flex;gap:12px;flex-wrap:wrap;font-size:14px}.hero,.card,.evidence,.video{background:linear-gradient(145deg,#172640,#111a2c);border:1px solid var(--line);border-radius:20px}.hero{padding:clamp(24px,5vw,54px);margin-bottom:20px}.eyebrow,.kicker{color:var(--mint);font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:800}.hero h1{font-size:clamp(38px,7vw,64px);line-height:1.05;letter-spacing:-.05em;margin:12px 0}.hero p{color:var(--muted);max-width:760px}.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid #405271;border-radius:99px;padding:5px 10px;color:#d5e1f4;font-size:12px}.notice{padding:14px 17px;border-left:3px solid var(--yellow);background:#352d1c66;border-radius:0 12px 12px 0;color:#f0dfb8;margin:20px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{padding:21px;scroll-margin-top:20px}.card h2{font-size:22px;margin:5px 0 8px}.card p,.card li{color:var(--muted)}.card ul{padding-left:20px}.code{background:#070d18;border:1px solid #2a3b58;border-radius:12px;padding:14px;overflow:auto;white-space:pre;font:13px/1.6 ui-monospace,Consolas,monospace;color:#d8e7ff}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.btn{display:inline-block;padding:9px 13px;border-radius:10px;background:var(--mint);color:#081923;font-weight:800;text-decoration:none}.btn.alt{background:transparent;border:1px solid #526585;color:var(--ink)}.evidence,.video{padding:22px;margin-top:18px}.slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}.slot{border:1px dashed #526585;border-radius:12px;padding:13px;color:var(--muted);font-size:13px;min-height:100px}.slot b{display:block;color:var(--ink);margin-bottom:5px}.video-frame{border:1px dashed #526585;border-radius:14px;min-height:180px;display:grid;place-items:center;text-align:center;color:var(--muted);padding:20px;margin-top:12px}.footer{margin-top:35px;border-top:1px solid var(--line);padding-top:20px;color:#8190aa;font-size:13px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.slots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top"><div class="brand">SO · GRUPO 1</div><nav class="nav"><a href="../index.html">Portada del proyecto</a><a href="../sprint-1/README.md">Sprint 1</a><a href="../README.md">Repositorio</a></nav></header>
+<section class="hero"><div class="eyebrow">Universidad del Valle · Sistemas Operativos · 2026-2</div><h1>Sprint 2<br>Servicios y seguridad</h1><p>Implementación y verificación de usuarios, permisos, firewall, acceso remoto SSH, automatización con Bash, administración de procesos y Docker Engine en Debian, con apoyo de la máquina gráfica Kubuntu.</p><div class="meta"><span class="pill">Grupo 1</span><span class="pill">VM consola: Debian</span><span class="pill">VM gráfica: Kubuntu</span><span class="pill">8 actividades</span><span class="pill">Video: 4 minutos</span></div></section>
+<div class="notice"><b>Estado de la entrega:</b> esta página organiza los procedimientos y los espacios de evidencia. Las capturas, los resultados y el video deben agregarse después de ejecutar las pruebas reales en las máquinas virtuales. No se consideran realizadas por el hecho de mostrar estos comandos.</div>
+<section class="grid">
+<article class="card" id="p1"><div class="kicker">Punto 01</div><h2>Usuarios, grupo y carpeta compartida</h2><p>Crear una cuenta por integrante, agruparlas en <code>proyecto</code> y preparar <code>/srv/proyecto</code> con herencia de grupo.</p><pre class="code">sudo addgroup proyecto
+sudo adduser luisa
+sudo adduser dario
+sudo usermod -aG proyecto luisa
+sudo usermod -aG proyecto dario
+sudo mkdir -p /srv/proyecto
+sudo chown root:proyecto /srv/proyecto
+sudo chmod 2770 /srv/proyecto
+getent group proyecto
+ls -ld /srv/proyecto
+id luisa
+id dario
+date</pre><p>Si las cuentas ya existen, no repitas su creación. Comprueba primero los nombres reales y cierra sesión para actualizar los grupos.</p></article>
+<article class="card" id="p2"><div class="kicker">Punto 02</div><h2>Sudo, chmod y chown</h2><p>Demostrar una cuenta administrativa y otra estándar. En este ejemplo Darío es administrador y Luisa no tiene sudo; cambien la asignación si así lo acuerda el grupo.</p><pre class="code">sudo usermod -aG sudo dario
+id dario
+id luisa
+sudo touch /srv/proyecto/prueba.txt
+sudo chown dario:proyecto /srv/proyecto/prueba.txt
+sudo chmod 660 /srv/proyecto/prueba.txt
+ls -l /srv/proyecto/prueba.txt
+sudo -l
+date</pre><p>Verifica cada cuenta por separado. No retires los privilegios de la única cuenta administrativa.</p></article>
+<article class="card" id="p3"><div class="kicker">Punto 03</div><h2>Firewall y puerto 8080</h2><p>Permitir SSH, denegar conexiones entrantes por defecto y comprobar el puerto 8080 cerrado y luego abierto.</p><pre class="code">sudo apt update
+sudo apt install -y ufw
+sudo ufw allow OpenSSH
+sudo ufw default deny incoming
+sudo ufw default allow outgoing
+sudo ufw enable
+sudo ufw status verbose
+sudo ufw status numbered
+date</pre><p>Para la prueba de apertura, añade temporalmente <code>sudo ufw allow 8080/tcp</code>, inicia <code>python3 -m http.server 8080 --bind 0.0.0.0</code> en Debian y desde Kubuntu ejecuta <code>curl -I http://IP_DEBIAN:8080</code>. Al terminar detén el servidor y elimina la regla si debe quedar cerrado.</p></article>
+<article class="card" id="p4"><div class="kicker">Punto 04</div><h2>SSH con llave y actualización</h2><p>Generar la llave desde Kubuntu, instalar la clave pública en Debian y probar la conexión sin contraseña de la cuenta remota.</p><pre class="code"># Kubuntu
+ssh-keygen -t ed25519 -C "grupo1-2026-2"
+ssh-copy-id dario@IP_DEBIAN
+ssh -o PreferredAuthentications=publickey dario@IP_DEBIAN
+
+# Debian
+sudo apt update
+sudo apt upgrade -y
+date
+cat /etc/os-release</pre><p>Usa la IP real de Debian. Nunca compartas la llave privada. Actualiza el sistema después de verificar el acceso por llave.</p></article>
+<article class="card" id="p5"><div class="kicker">Punto 05</div><h2>Script gráfico Bash</h2><p>El archivo <code>scripts/resumen-sistema.sh</code> contiene función, condición, ciclo y comentarios. Debe ejecutarse desde un ícono en el escritorio o menú de Kubuntu.</p><pre class="code">chmod +x scripts/resumen-sistema.sh
+./scripts/resumen-sistema.sh</pre><p>Configura el lanzador KDE <code>.desktop</code> con la ruta absoluta al script. La evidencia debe mostrar el lanzamiento desde el ícono y el resultado real.</p><div class="actions"><a class="btn alt" href="../scripts/resumen-sistema.sh">Ver script gráfico</a></div></article>
+<article class="card" id="p6"><div class="kicker">Punto 06</div><h2>Script de consola y validaciones</h2><p>El archivo <code>scripts/contar-archivos.sh</code> recibe una ruta, valida argumentos y devuelve códigos de salida distintos de cero ante errores.</p><pre class="code">chmod +x scripts/contar-archivos.sh
+./scripts/contar-archivos.sh /srv/proyecto
+echo $?
+./scripts/contar-archivos.sh /ruta/no-existe
+echo $?
+./scripts/contar-archivos.sh
+echo $?
+date</pre><p>Resultados esperados: 0 para éxito, 1 para ruta inexistente, 2 para cantidad incorrecta de argumentos y 3 si falta permiso de lectura.</p><div class="actions"><a class="btn alt" href="../scripts/contar-archivos.sh">Ver script de consola</a></div></article>
+<article class="card" id="p7"><div class="kicker">Punto 07</div><h2>Administración de procesos</h2><p>Utilizar <code>ps</code>, <code>top</code>, <code>kill</code>, <code>nice</code> y <code>renice</code>; explicar y observar los estados R, S, T y Z.</p><pre class="code">ps -eo pid,ppid,stat,ni,comm
+top
+sleep 300 &
+PID=$!
+ps -o pid,stat,ni,comm -p "$PID"
+nice -n 10 sleep 300 &
+PID_NICE=$!
+renice 15 -p "$PID_NICE"
+ps -o pid,stat,ni,comm -p "$PID_NICE"
+kill "$PID" "$PID_NICE"
+date</pre><p>Para T, suspende un <code>sleep</code> en primer plano con Ctrl+Z y consulta <code>ps</code>. Para Z, usa el procedimiento de laboratorio documentado en el README. No mates procesos del sistema.</p></article>
+<article class="card" id="p8"><div class="kicker">Punto 08</div><h2>Docker Engine y hello-world</h2><p>Instalar Docker en Debian, habilitar el servicio y ejecutar el contenedor de prueba. El paquete de Debian puede instalarse desde sus repositorios.</p><pre class="code">sudo apt update
+sudo apt install -y docker.io
+sudo systemctl enable --now docker
+sudo systemctl status docker --no-pager
+sudo docker version
+sudo docker run hello-world
+date</pre><p>Después de agregar el usuario al grupo <code>docker</code>, cierra sesión y vuelve a entrar. Demuestra <code>groups</code> y <code>docker run hello-world</code> sin sudo, si ese es el método exigido por el docente. El grupo docker concede privilegios equivalentes a root.</p></article>
+</section>
+<section class="evidence"><div class="kicker">Evidencias del sprint</div><h2>Registro de las ocho capturas</h2><p>Reemplazar cada espacio por la captura original tomada en la VM. Cada captura debe mostrar el prompt, los comandos completos y <code>date</code>; no recortar ni editar.</p><div class="slots">
+<div class="slot"><b>01 · Usuarios</b>Captura real pendiente</div><div class="slot"><b>02 · Permisos</b>Captura real pendiente</div><div class="slot"><b>03 · Firewall</b>Captura real pendiente</div><div class="slot"><b>04 · SSH</b>Captura real pendiente</div><div class="slot"><b>05 · Script gráfico</b>Captura real pendiente</div><div class="slot"><b>06 · Script consola</b>Captura real pendiente</div><div class="slot"><b>07 · Procesos</b>Captura real pendiente</div><div class="slot"><b>08 · Docker</b>Captura real pendiente</div>
+</div></section>
+<section class="video"><div class="kicker">Demostración audiovisual</div><h2>Video del Sprint 2 · 4 minutos</h2><p>Insertar aquí el video final. Debe ser una grabación continua de pantalla y todos los integrantes deben aparecer con su rostro.</p><div class="video-frame">Video pendiente de grabación y publicación<br>Agregar aquí el enlace o reproductor del video final.</div></section>
+<section class="card" style="margin-top:18px"><div class="kicker">Documentación complementaria</div><h2>Guía completa y repositorio</h2><p>Consulta el README para ver explicaciones ampliadas, pruebas sugeridas, códigos de salida, estados de procesos y criterios de entrega.</p><div class="actions"><a class="btn" href="README.md">Abrir guía detallada</a><a class="btn alt" href="https://github.com/montilladario90-png/Proyecto-final-S.O">Abrir repositorio GitHub</a></div></section>
+<footer class="footer">Proyecto Final de Sistemas Operativos · Grupo 1 · Universidad del Valle · 2026-2<br>Las pruebas, capturas y video deben corresponder a ejecuciones reales del equipo.</footer>
+</main></body></html>
