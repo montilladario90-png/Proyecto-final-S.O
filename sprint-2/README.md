@@ -294,18 +294,25 @@ date
 
 ### Estructura sugerida de evidencias
 
+Las seis fotografías iniciales se conservan como JPEG originales y se muestran individualmente en la galería de `index.html`. Deben copiarse en `sprint-2/evidencias/` usando los nombres incluidos en el paquete de evidencias. No sustituyen las ocho capturas finales de la entrega.
+
 ```text
 sprint-2/
 ├── README.md
+├── index.html
 └── evidencias/
-    ├── 01-usuarios-grupo.png
-    ├── 02-permisos-sudo.png
-    ├── 03-firewall-8080.png
-    ├── 04-ssh-llaves.png
-    ├── 05-script-grafico.png
-    ├── 06-script-consola.png
-    ├── 07-procesos-estados.png
-    └── 08-docker-hello-world.png
+    ├── 01-consulta-usuarios-y-grupo.jpg
+    ├── 02-grupos-y-prueba-sudo.jpg
+    ├── 03-verificacion-sudo.jpg
+    ├── 04-creacion-de-usuarios.jpg
+    ├── 05-usuarios-y-grupo-proyecto.jpg
+    ├── 06-prueba-permisos-compartidos.jpg
+    ├── 07-firewall-8080.png
+    ├── 08-ssh-llaves.png
+    ├── 09-script-grafico.png
+    ├── 10-script-consola.png
+    ├── 11-procesos-estados.png
+    └── 12-docker-hello-world.png
 
 scripts/
 ├── resumen-sistema.sh
