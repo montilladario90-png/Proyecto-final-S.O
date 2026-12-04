@@ -3,6 +3,7 @@
 En esta carpeta se almacenan las cinco capturas originales de diagnóstico de Debian. Conserva los nombres de archivo para que la galería de `index.html` pueda mostrarlas correctamente.
 
 - `01-debian-version-sistema.jpg`
+![Texto alternativo](images/foto.png)
 - `02-debian-particiones-iniciales.jpg`
 - `03-debian-montajes-findmnt.jpg`
 - `04-debian-red-nat.jpg`
