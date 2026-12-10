@@ -1,6 +1,6 @@
 # Evidencias fotográficas · Sprint M.D. 2
 
-Esta carpeta está destinada a las capturas del trabajo de usuarios, grupos, permisos y diagnóstico de servicios realizadas en Debian el 4 de diciembre de 2026.
+En esta carpeta estanlas capturas del trabajo de usuarios, grupos, permisos y diagnóstico de servicios realizadas en Debian.
 
 <img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 11 34 21 AM" src="https://github.com/user-attachments/assets/4f23b714-baea-40e6-b7e4-d7cf62b36d0f" />
 <img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 11 29 17 AM" src="https://github.com/user-attachments/assets/9c843bcb-f40d-4471-ad94-18bd85c9ee06" />
