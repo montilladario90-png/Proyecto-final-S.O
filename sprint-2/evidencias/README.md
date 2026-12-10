@@ -22,10 +22,3 @@ Esta carpeta está destinada a las capturas del trabajo de usuarios, grupos, per
 | `14-diagnostico-de-paquetes-ssh-y-ufw.jpg` | Diagnóstico de paquetes SSH y UFW no encontrados. |
 | `15-segundo-diagnostico-de-ssh-y-ufw.jpg` | Segundo registro del diagnóstico de SSH y UFW. |
 
-## Integridad de las imágenes
-
-Los archivos del paquete de entrega son copias byte por byte de los JPEG recibidos. No se redimensionaron ni recomprimieron. Todas tienen 1280 píxeles de ancho; las alturas originales varían entre 498 y 960 píxeles.
-
-**Nota sobre el contenido:** algunas capturas documentan errores de sintaxis y paquetes/servicios que todavía no estaban instalados. Se conservan como registro del proceso de diagnóstico y no demuestran por sí solas que SSH o UFW ya funcionen.
-
-Para completar la publicación, extraer los 15 archivos del paquete y cargarlos en esta misma carpeta mediante **Add file → Upload files**.
