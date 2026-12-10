@@ -2,23 +2,18 @@
 
 Esta carpeta está destinada a las capturas del trabajo de usuarios, grupos, permisos y diagnóstico de servicios realizadas en Debian el 4 de diciembre de 2026.
 
-## Archivos preparados
-
-| Archivo | Contenido de la captura |
-|---|---|
-| `01-consulta-inicial-de-usuarios.jpg` | Consulta de cuentas y grupo antes de su creación. |
-| `02-consulta-de-grupos-y-sudo.jpg` | Consulta de grupos y prueba de sintaxis de sudo. |
-| `03-resultado-de-sudo-list.jpg` | Salida de ayuda por sintaxis incorrecta de sudo. |
-| `04-verificacion-de-privilegios-vboxdebian.jpg` | Verificación de privilegios del usuario administrador. |
-| `05-creacion-de-usuarios-dario-y-luisa.jpg` | Creación de las cuentas Darío y Luisa. |
-| `06-verificacion-de-grupo-e-identidades.jpg` | Verificación del grupo proyecto e identificadores. |
-| `07-prueba-de-ruta-de-proyecto.jpg` | Comprobación de la ruta de proyecto. |
-| `08-asignacion-de-grupo-y-permisos.jpg` | Incorporación de usuarios al grupo y permisos de carpeta. |
-| `09-prueba-de-archivos-compartidos.jpg` | Prueba de creación de archivos por los integrantes. |
-| `10-prueba-sudo-usuario-fernanda.jpg` | Prueba de sudo desde la cuenta Fernanda. |
-| `11-verificacion-de-usuario-sin-sudo.jpg` | Verificación de que Fernanda no tiene privilegios sudo. |
-| `12-denegacion-de-escritura-en-carpeta.jpg` | Prueba de permiso denegado antes de agregar el usuario al grupo. |
-| `13-validacion-de-acceso-al-grupo-proyecto.jpg` | Verificación de pertenencia al grupo y archivos creados. |
-| `14-diagnostico-de-paquetes-ssh-y-ufw.jpg` | Diagnóstico de paquetes SSH y UFW no encontrados. |
-| `15-segundo-diagnostico-de-ssh-y-ufw.jpg` | Segundo registro del diagnóstico de SSH y UFW. |
-
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 11 34 21 AM" src="https://github.com/user-attachments/assets/4f23b714-baea-40e6-b7e4-d7cf62b36d0f" />
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 11 29 17 AM" src="https://github.com/user-attachments/assets/9c843bcb-f40d-4471-ad94-18bd85c9ee06" />
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 11 24 15 AM" src="https://github.com/user-attachments/assets/8c3aa78b-e5ad-4d47-8ed2-5febf2fb7d14" />
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 11 18 32 AM" src="https://github.com/user-attachments/assets/8886b581-e17a-4606-bc2c-9a38c771315f" />
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 11 15 02 AM" src="https://github.com/user-attachments/assets/8792af2b-0762-4172-8e5b-9a31c113cea4" />
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 11 00 44 AM" src="https://github.com/user-attachments/assets/983aa775-7126-46b1-85b5-22efdc5cb9c4" />
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 10 52 57 AM" src="https://github.com/user-attachments/assets/0041302d-c7d4-4144-84dd-18d26c5a5385" />
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 10 43 29 AM" src="https://github.com/user-attachments/assets/b57ea3d1-eeb5-4812-8e32-19ee30b06ae6" />
+<img width="1280" height="498" alt="WhatsApp Image 2026-12-04 at 10 25 32 AM" src="https://github.com/user-attachments/assets/f8b54a20-e51e-4b3a-a4da-43168c682c52" />
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 10 23 07 AM" src="https://github.com/user-attachments/assets/0a7a4636-23fd-4941-a437-0e0746f454cd" />
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 10 17 36 AM" src="https://github.com/user-attachments/assets/dffaa69c-90db-4236-a051-d5a4654a6791" />
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-04 at 10 14 29 AM" src="https://github.com/user-attachments/assets/c54421c9-e56d-4eb1-8c25-96f434ea947c" />
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-04 at 10 11 28 AM" src="https://github.com/user-attachments/assets/03b4bbdc-f3bf-4b7d-9d09-34d38f97c5be" />
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-04 at 10 06 06 AM" src="https://github.com/user-attachments/assets/5c572a7e-0077-4f0a-8ad4-735df0ba0581" />
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 11 41 00 AM" src="https://github.com/user-attachments/assets/05e9d204-ea1a-418c-a5d3-4a6c68052ebb" />
