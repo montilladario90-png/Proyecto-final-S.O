@@ -312,3 +312,21 @@ Las capturas deben ser originales y sin edición. Incluir prompt y `date` según
 ## 13. Declaración de uso de IA
 
 Se utilizó una herramienta de IA como apoyo para organizar la documentación y proponer ejemplos de Dockerfile, manifiesto YAML y comandos. El equipo debe revisar, comprender y adaptar los archivos, ejecutar las pruebas en sus propias máquinas, registrar los resultados y elaborar de forma auténtica las evidencias y conclusiones. La IA no sustituye la ejecución, las capturas ni la participación individual.
+
+
+## Evidencias fotográficas · preparación de Debian y Docker Engine
+
+Se incorporan ocho capturas originales de Debian 13.8. Documentan la actualización del índice de paquetes, la consulta de candidatos, el diagnóstico inicial de SSH, la inspección de procesos y la instalación/configuración de `docker.io`.
+
+| Archivo | Qué documenta |
+|---|---|
+| [01-descarga-dependencias-docker.jpg](evidencias/01-descarga-dependencias-docker.jpg) | Descarga de dependencias del paquete docker.io. |
+| [02-diagnostico-ssh-y-red.jpg](evidencias/02-diagnostico-ssh-y-red.jpg) | Estado inicial de SSH y red NAT. |
+| [03-inspeccion-de-procesos-top.jpg](evidencias/03-inspeccion-de-procesos-top.jpg) | Inspección de procesos con top. |
+| [04-actualizacion-indice-paquetes.jpg](evidencias/04-actualizacion-indice-paquetes.jpg) | Actualización del índice de paquetes. |
+| [05-candidatos-ufw-ssh-docker.jpg](evidencias/05-candidatos-ufw-ssh-docker.jpg) | Consulta de candidatos de UFW, OpenSSH y Docker. |
+| [06-verificacion-debian-13-8.jpg](evidencias/06-verificacion-debian-13-8.jpg) | Verificación de Debian 13.8. |
+| [07-instalacion-paquete-docker-io.jpg](evidencias/07-instalacion-paquete-docker-io.jpg) | Instalación de docker.io. |
+| [08-configuracion-docker-y-containerd.jpg](evidencias/08-configuracion-docker-y-containerd.jpg) | Configuración de Docker y containerd. |
+
+> **Alcance:** estas capturas documentan la preparación de Docker Engine en Debian. No sustituyen las evidencias requeridas del Sprint M.D. 3: Dockerfile Ubuntu construido, contenedor propio probado, push/pull de Docker Hub y despliegue de dos réplicas en Minikube/Kubernetes. Los archivos originales deben agregarse en esta carpeta sin volver a comprimirlos.
