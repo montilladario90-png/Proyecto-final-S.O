@@ -134,13 +134,28 @@ En el repositorio de Docker Hub debe quedar una descripción que incluya:
 
 ## 5. Kubernetes con Minikube: 3 GB y sin sudo
 
-Realizar en Debian (`g01-consola`). Instalar Minikube y kubectl siguiendo la documentación oficial para Debian/Linux y el driver disponible en el entorno. La consigna exige ejecutar Minikube con **3 GB de memoria y sin sudo**. No ejecutar `minikube` con `sudo`.
+Realizar en Debian (`g01-consola`). La configuración inicial de VirtualBox que revisamos mostraba 2 GB de RAM; eso no alcanza para reservar 3 GB al clúster. Apaga la VM y aumenta su memoria a **4096 MB como mínimo** antes de iniciar Minikube. Mantén la cantidad de CPU requerida por el curso.
 
-Comprobar las herramientas:
+Instalar Minikube en el directorio personal para no necesitar sudo durante su ejecución (Debian amd64):
 
 ```bash
+mkdir -p "$HOME/.local/bin"
+curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+install -m 0755 minikube-linux-amd64 "$HOME/.local/bin/minikube"
+rm minikube-linux-amd64
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$HOME/.bashrc"
+source "$HOME/.bashrc"
 minikube version
-kubectl version --client
+```
+
+Antes de continuar, asegúrate de que Docker esté activo y de que el usuario normal pueda ejecutar `docker version` sin sudo. El grupo `docker` concede privilegios equivalentes a root; úsalo solo con una cuenta de confianza.
+
+Minikube incluye un comando kubectl. Para usar el nombre abreviado en esta terminal:
+
+```bash
+echo "alias kubectl='minikube kubectl --'" >> "$HOME/.bashrc"
+source "$HOME/.bashrc"
+minikube kubectl -- version
 ```
 
 Iniciar Minikube con 3 GB:
