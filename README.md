@@ -34,7 +34,9 @@
 > El Sprint M.D. 2 desarrolla la administración de usuarios y permisos, firewall, acceso SSH mediante llaves, scripts Bash, gestión de procesos y Docker Engine. Las pruebas, capturas y video deben completarse con evidencias obtenidas en las máquinas virtuales del grupo.
 
 ## Sprint M.D. 3 — Cierre: Docker Hub y Kubernetes
-- [Desarrollo completo del Sprint M.D. 3](sprint-3/README.md)
+- [Página del Sprint M.D. 3 en el sitio web](sprint-3/index.html)
+- [Guía técnica y comandos](sprint-3/README.md)
+- [README para publicar en Docker Hub](sprint-3/README-DockerHub.md)
 - [Dockerfile basado en Ubuntu](Dockerfile)
 - [Manifiesto Kubernetes de dos réplicas](kubernetes/deployment.yaml)
 
