@@ -15,7 +15,15 @@
 <header class="top"><strong>SO · GRUPO 1</strong><nav><a href="../index.html">Portada</a> · <a href="../README.md">Repositorio</a></nav></header>
 <section class="hero"><div class="eyebrow">Universidad del Valle · Sistemas Operativos 750001C · 2026-2</div><h1>Sprint M.D. 3<br>Docker Hub y Kubernetes</h1><p>Construcción de una imagen basada en Ubuntu, ciclo de vida de contenedores Docker, publicación pública en Docker Hub y despliegue de dos réplicas con Minikube.</p><span class="pill">Grupo 1</span><span class="pill">Debian 13.8</span><span class="pill">Imagen base: Ubuntu 24.04</span><span class="pill">Video: 5 minutos</span><p><b>Integrantes:</b> Luisa Fernanda Ortega y Darío Montilla Narváez.</p></section>
 <div class="warning"><b>Estado:</b> esta página contiene los procedimientos, Dockerfile, manifiesto e imágenes de preparación. Las pruebas de build, contenedor, Docker Hub y Kubernetes deben ejecutarse en la VM y registrarse con capturas reales. No se presentan como completadas sin su evidencia.</div>
-<section class="section" id="dockerfile"><div class="kicker">01 · Dockerfile</div><h2>Construir la imagen Ubuntu</h2><p>El Grupo 1 tiene Ubuntu como base asignada. El Dockerfile instala Git, curl, nano y build-essential; crea <code>appuser</code> y ejecuta el proceso como usuario normal, no como root.</p><a class="btn" href="../Dockerfile">Ver Dockerfile</a><a class="btn" href="README.md">Guía completa</a><pre class="code"># Desde la raíz del repositorio en Debian
+<section class="section" id="dockerfile"><div class="kicker">01 · Dockerfile</div><h2>Construir la imagen Ubuntu</h2><p>El Grupo 1 tiene Ubuntu como base asignada. El Dockerfile instala Git, curl, nano y build-essential; crea <code>appuser</code> y ejecuta el proceso como usuario normal, no como root.</p><a class="btn" href="../Dockerfile">Ver Dockerfile</a><a class="btn" href="README.md">Guía completa</a><pre class="code"># Activar Docker y probar el motor
+sudo systemctl enable --now docker
+sudo systemctl is-active docker
+sudo usermod -aG docker "$USER"
+newgrp docker
+docker version
+docker run --rm hello-world
+
+# Desde la raíz del repositorio en Debian
 docker build -t grupo1-so:1.0 -f Dockerfile .
 docker image ls
 docker image inspect grupo1-so:1.0
