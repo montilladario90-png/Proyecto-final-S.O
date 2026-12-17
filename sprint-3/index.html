@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sprint M.D. 3 del Proyecto Final de Sistemas Operativos, Grupo 1: Docker, Docker Hub y Kubernetes.">
+<title>Sprint M.D. 3 · Docker Hub y Kubernetes | Grupo 1</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#142039;--panel2:#0d1729;--line:#30425f;--text:#eef3ff;--muted:#aab7cf;--mint:#73e0bd;--blue:#8ab4ff;--gold:#f5ca72}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#21385b,transparent 34rem),var(--bg);color:var(--text);font:16px/1.65 system-ui,Segoe UI,sans-serif}a{color:var(--blue)}.wrap{max-width:1150px;margin:auto;padding:24px 22px 80px}.top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.hero,.card,.section{border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#172640,#111a2c);padding:22px;margin:18px 0}.hero{padding:clamp(26px,5vw,54px)}.eyebrow,.kicker{color:var(--mint);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}h1{font-size:clamp(38px,6vw,62px);line-height:1.04;letter-spacing:-.045em;margin:10px 0}h2{font-size:27px;margin:4px 0 12px}h3{margin:4px 0 8px}.muted,p,li{color:var(--muted)}.pill{display:inline-block;border:1px solid #405371;border-radius:99px;padding:4px 10px;margin:4px 6px 0 0;font-size:12px}.warning{border-left:3px solid var(--gold);padding:12px 15px;background:#352d1c66;border-radius:0 10px 10px 0;margin:16px 0;color:#f0dfb8}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.code{background:#060c17;border:1px solid #2d405f;border-radius:12px;padding:14px;overflow:auto;white-space:pre;font:13px/1.65 ui-monospace,Consolas,monospace;color:#d8e7ff}code{color:#9fe8d2;background:#0a1220;padding:2px 5px;border-radius:4px}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.gallery figure{margin:0;padding:12px;background:var(--panel2);border:1px solid var(--line);border-radius:13px}.gallery figcaption{font-size:13px;font-weight:750;margin-bottom:9px}.gallery img{display:block;width:100%;height:auto;max-width:100%;border-radius:8px}.video{border:1px dashed #617493;border-radius:13px;padding:18px;text-align:center}.video video{display:block;width:100%;max-height:620px;margin-top:10px}.btn{display:inline-block;padding:9px 13px;border-radius:10px;background:var(--mint);color:#081923;text-decoration:none;font-weight:800;margin:5px 8px 5px 0}.small{font-size:13px}.footer{border-top:1px solid var(--line);padding-top:18px;color:#8190aa;font-size:13px;margin-top:30px}
+@media(max-width:760px){.grid,.gallery{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top"><strong>SO · GRUPO 1</strong><nav><a href="../index.html">Portada</a> · <a href="../README.md">Repositorio</a></nav></header>
+<section class="hero"><div class="eyebrow">Universidad del Valle · Sistemas Operativos 750001C · 2026-2</div><h1>Sprint M.D. 3<br>Docker Hub y Kubernetes</h1><p>Construcción de una imagen basada en Ubuntu, ciclo de vida de contenedores Docker, publicación pública en Docker Hub y despliegue de dos réplicas con Minikube.</p><span class="pill">Grupo 1</span><span class="pill">Debian 13.8</span><span class="pill">Imagen base: Ubuntu 24.04</span><span class="pill">Video: 5 minutos</span><p><b>Integrantes:</b> Luisa Fernanda Ortega y Darío Montilla Narváez.</p></section>
+<div class="warning"><b>Estado:</b> esta página contiene los procedimientos, Dockerfile, manifiesto e imágenes de preparación. Las pruebas de build, contenedor, Docker Hub y Kubernetes deben ejecutarse en la VM y registrarse con capturas reales. No se presentan como completadas sin su evidencia.</div>
+<section class="section" id="dockerfile"><div class="kicker">01 · Dockerfile</div><h2>Construir la imagen Ubuntu</h2><p>El Grupo 1 tiene Ubuntu como base asignada. El Dockerfile instala Git, curl, nano y build-essential; crea <code>appuser</code> y ejecuta el proceso como usuario normal, no como root.</p><a class="btn" href="../Dockerfile">Ver Dockerfile</a><a class="btn" href="README.md">Guía completa</a><pre class="code"># Desde la raíz del repositorio en Debian
+docker build -t grupo1-so:1.0 -f Dockerfile .
+docker image ls
+docker image inspect grupo1-so:1.0
+
+# Verificar usuario y herramientas
+docker run --rm grupo1-so:1.0 whoami
+docker run --rm grupo1-so:1.0 git --version
+docker run --rm grupo1-so:1.0 curl --version
+docker run --rm grupo1-so:1.0 gcc --version
+date</pre><p class="small">Resultado esperado de <code>whoami</code>: <code>appuser</code>. La imagen se fija en Ubuntu 24.04 LTS para repetir la construcción con una base definida.</p></section>
+<section class="section" id="contenedor"><div class="kicker">02 · Contenedor</div><h2>Ejecutar y administrar el contenedor</h2><p>El proceso principal registra una línea cada 30 segundos para que <code>docker logs</code> tenga una salida observable.</p><pre class="code">docker run -d --name grupo1-prueba grupo1-so:1.0
+docker ps
+docker exec -it grupo1-prueba bash
+
+# Dentro del contenedor:
+whoami
+id
+git --version
+curl --version
+gcc --version
+exit
+
+# Desde Debian:
+docker logs --tail 5 grupo1-prueba
+docker inspect grupo1-prueba
+docker stop grupo1-prueba
+docker ps -a
+docker rm grupo1-prueba
+date</pre></section>
+<section class="section" id="hub"><div class="kicker">03 · Docker Hub</div><h2>Publicar y recuperar la imagen</h2><ol><li>Crear en Docker Hub un repositorio público llamado <code>grupo1-so</code>.</li><li>Iniciar sesión con un token de acceso, sin guardar credenciales en GitHub.</li><li>Etiquetar, enviar, borrar las referencias locales y descargar de nuevo.</li><li>Publicar el texto de <code>README-DockerHub.md</code> en la descripción del repositorio.</li></ol><pre class="code">docker login -u DOCKERHUB_USUARIO
+docker tag grupo1-so:1.0 DOCKERHUB_USUARIO/grupo1-so:1.0
+docker push DOCKERHUB_USUARIO/grupo1-so:1.0
+
+# Después de detener y eliminar los contenedores que usen esta imagen:
+docker rmi grupo1-so:1.0 DOCKERHUB_USUARIO/grupo1-so:1.0
+docker image ls | grep grupo1-so || true
+docker pull DOCKERHUB_USUARIO/grupo1-so:1.0
+docker image inspect DOCKERHUB_USUARIO/grupo1-so:1.0
+docker run --rm DOCKERHUB_USUARIO/grupo1-so:1.0 whoami
+date</pre><p><a class="btn" href="README-DockerHub.md">README para Docker Hub</a><span class="small">Sustituir <code>DOCKERHUB_USUARIO</code> por la cuenta pública real.</span></p></section>
+<section class="section" id="kubernetes"><div class="kicker">04 · Kubernetes</div><h2>Minikube, 3 GB y dos réplicas</h2><div class="warning"><b>Memoria de la VM:</b> la configuración que vimos anteriormente mostraba Debian con 2 GB de RAM. Antes de ejecutar Minikube con 3 GB, apaga Debian en VirtualBox y aumenta la RAM asignada a 4096 MB como mínimo. No ejecutes Minikube con sudo.</div><p>Instalar Minikube en el directorio del usuario permite ejecutar el binario sin instalarlo globalmente. El driver Docker requiere que el usuario pueda ejecutar Docker.</p><pre class="code"># Como usuario normal en Debian
+mkdir -p "$HOME/.local/bin"
+curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+install -m 0755 minikube-linux-amd64 "$HOME/.local/bin/minikube"
+rm minikube-linux-amd64
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$HOME/.bashrc"
+source "$HOME/.bashrc"
+
+minikube version
+docker version
+
+# Iniciar con 3 GB, sin sudo
+minikube start --driver=docker --memory=3072 --cpus=2
+minikube status
+minikube kubectl -- get nodes -o wide
+date</pre><p>Antes de aplicar el YAML, sustituir el usuario de Docker Hub:</p><pre class="code">nano kubernetes/deployment.yaml
+# image: DOCKERHUB_USUARIO/grupo1-so:1.0
+
+minikube kubectl -- apply -f kubernetes/deployment.yaml
+minikube kubectl -- get deployments
+minikube kubectl -- get pods -o wide
+minikube kubectl -- describe deployment grupo1-so
+date</pre><p>Entrar a una réplica y verificar el usuario:</p><pre class="code">minikube kubectl -- get pods
+minikube kubectl -- exec -it NOMBRE_DEL_POD -- bash
+# Dentro del pod:
+whoami
+id
+git --version
+gcc --version
+exit</pre><p>Escalar a tres, borrar un pod y comprobar que el Deployment lo recrea. Finalmente regresar a dos réplicas:</p><pre class="code">minikube kubectl -- scale deployment grupo1-so --replicas=3
+minikube kubectl -- get pods
+minikube kubectl -- delete pod NOMBRE_DEL_POD
+minikube kubectl -- get pods -w
+# Cuando aparezca el nuevo pod, Ctrl+C
+minikube kubectl -- scale deployment grupo1-so --replicas=2
+minikube kubectl -- get deployments
+minikube kubectl -- get pods
+date</pre><a class="btn" href="../kubernetes/deployment.yaml">Ver deployment.yaml</a></section>
+<section class="section" id="evidencias"><div class="kicker">05 · Evidencias</div><h2>Preparación de Debian y Docker Engine</h2><p>Estas capturas registran las pruebas preliminares: APT, paquetes disponibles, versión Debian, revisión de procesos e instalación de <code>docker.io</code>. No sustituyen las capturas finales de Dockerfile, contenedor, Docker Hub y Kubernetes.</p><div class="gallery"><figure><figcaption>01 · Descarga de dependencias del paquete docker.io</figcaption><img src="https://github.com/user-attachments/assets/2b08fd35-c582-42cf-9f2a-564fdc214a48" width="1280" height="960" alt="Descarga de dependencias del paquete docker.io" loading="lazy" decoding="async"></figure>
+<figure><figcaption>02 · Estado inicial de SSH y red NAT</figcaption><img src="https://github.com/user-attachments/assets/277922ac-eb71-4b0f-9560-9cca4a23600a" width="1280" height="960" alt="Estado inicial de SSH y red NAT" loading="lazy" decoding="async"></figure>
+<figure><figcaption>03 · Inspección de procesos con top</figcaption><img src="https://github.com/user-attachments/assets/53bb74a5-3272-490c-9b25-0b722abec2ed" width="1280" height="534" alt="Inspección de procesos con top" loading="lazy" decoding="async"></figure>
+<figure><figcaption>04 · Actualización del índice de paquetes</figcaption><img src="https://github.com/user-attachments/assets/31db147b-8377-4742-aaf6-88c8622f5458" width="1280" height="456" alt="Actualización del índice de paquetes" loading="lazy" decoding="async"></figure>
+<figure><figcaption>05 · Candidatos de UFW, OpenSSH y Docker</figcaption><img src="https://github.com/user-attachments/assets/98443835-9d40-4f9b-aa82-db26efed402f" width="1280" height="670" alt="Candidatos de UFW, OpenSSH y Docker" loading="lazy" decoding="async"></figure>
+<figure><figcaption>06 · Verificación de Debian 13.8</figcaption><img src="https://github.com/user-attachments/assets/7412079e-88dc-49ff-a466-070b338f1f55" width="1280" height="960" alt="Verificación de Debian 13.8" loading="lazy" decoding="async"></figure>
+<figure><figcaption>07 · Instalación de docker.io</figcaption><img src="https://github.com/user-attachments/assets/64251898-8a31-42ea-a1d8-6c3ea774fc58" width="1280" height="960" alt="Instalación de docker.io" loading="lazy" decoding="async"></figure>
+<figure><figcaption>08 · Configuración de Docker y containerd</figcaption><img src="https://github.com/user-attachments/assets/a14828e0-ebaf-423d-a743-fc23e96f81a8" width="1280" height="960" alt="Configuración de Docker y containerd" loading="lazy" decoding="async"></figure></div><p class="small">Las fotografías se muestran por separado y conservan la proporción original. El navegador adapta únicamente el ancho de visualización.</p></section>
+<section class="section" id="video"><div class="kicker">06 · Video de entrega</div><h2>Demostración continua de cinco minutos</h2><div class="video"><b>Video pendiente de incorporar</b><p class="muted">Grabar una sola toma continua de 5 minutos, mostrar a todos los integrantes y cubrir Dockerfile, ciclo del contenedor, Docker Hub y Kubernetes. Cuando el MP4 esté listo, subirlo a esta carpeta con el nombre <code>sprint3-video.mp4</code>.</p><video controls preload="metadata"><source src="evidencias/sprint3-video.mp4" type="video/mp4">Tu navegador no admite video HTML5.</video></div></section>
+<section class="section"><div class="kicker">07 · Entrega</div><h2>Lista final</h2><ul><li>Dockerfile comentado basado en Ubuntu con Git, curl, editor, compilador y usuario sin privilegios.</li><li>Contenedor: run, ps, exec, logs, stop, rm e inspect.</li><li>Imagen pública en Docker Hub; README publicado, push, borrado local y pull probados.</li><li>Minikube sin sudo y con 3 GB; dos réplicas, exec, escalado y borrado/recreación de un pod.</li><li>Dockerfile y YAML en GitHub; capturas reales y video continuo de cinco minutos.</li><li>Dos commits propios de cada integrante durante Sprint 3.</li><li><code>codigo_sprint3.txt</code> en ambas VM, mostrado con <code>cat</code> y <code>date</code>.</li></ul><pre class="code">cat ~/codigo_sprint3.txt
+date</pre></section>
+<footer class="footer">Proyecto Final de Sistemas Operativos 750001C · Grupo 1 · Universidad del Valle · 2026-2</footer>
+</main></body></html>
