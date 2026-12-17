@@ -36,7 +36,7 @@ RUN apt-get update \
 RUN useradd --create-home --shell /bin/bash appuser
 USER appuser
 WORKDIR /home/appuser
-CMD ["sleep", "infinity"]
+CMD ["bash", "-lc", "while true; do echo \"$(date -Iseconds) - Grupo 1: contenedor activo como $(whoami)\"; sleep 30; done"]
 ```
 
 Construir la imagen desde la raíz del repositorio en Debian:
@@ -92,7 +92,7 @@ docker rm grupo1-prueba
 date
 ```
 
-Si `docker logs` no muestra texto, explicarlo: el proceso principal `sleep infinity` no genera salida. No inventar registros.
+El proceso principal escribe una línea en la salida estándar cada 30 segundos; `docker logs --tail 5 grupo1-prueba` debe mostrar esas líneas. No inventar registros si no aparecen: revisar el estado del contenedor y el CMD de la imagen.
 
 ## 4. Publicar la imagen en Docker Hub
 
@@ -146,7 +146,7 @@ kubectl version --client
 Iniciar Minikube con 3 GB:
 
 ```bash
-minikube start --memory=3072
+minikube start --driver=docker --memory=3072 --cpus=2
 minikube status
 kubectl get nodes -o wide
 date
@@ -330,3 +330,12 @@ Se incorporan ocho capturas originales de Debian 13.8. Documentan la actualizaci
 | [08-configuracion-docker-y-containerd.jpg](evidencias/08-configuracion-docker-y-containerd.jpg) | Configuración de Docker y containerd. |
 
 > **Alcance:** estas capturas documentan la preparación de Docker Engine en Debian. No sustituyen las evidencias requeridas del Sprint M.D. 3: Dockerfile Ubuntu construido, contenedor propio probado, push/pull de Docker Hub y despliegue de dos réplicas en Minikube/Kubernetes. Los archivos originales deben agregarse en esta carpeta sin volver a comprimirlos.
+
+
+## Página web y README de Docker Hub
+
+- [Abrir la página Sprint M.D. 3 en GitHub Pages](index.html).
+- [README preparado para la descripción pública de Docker Hub](README-DockerHub.md).
+- [Manifiesto Kubernetes](../kubernetes/deployment.yaml).
+
+La página independiente contiene los cuatro bloques requeridos, los comandos y las ocho fotografías de preparación del entorno. Cuando el equipo grabe el video, debe guardarlo como `sprint3-video.mp4` dentro de `sprint-3/evidencias/` o actualizar la ruta del reproductor en `index.html`.
