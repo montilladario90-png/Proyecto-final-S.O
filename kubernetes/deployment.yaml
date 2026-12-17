@@ -16,10 +16,11 @@ spec:
     spec:
       containers:
         - name: entorno-so
-          # Reemplazar por la imagen publicada en Docker Hub.
+          # Reemplazar DOCKERHUB_USUARIO por el usuario real de Docker Hub.
           image: DOCKERHUB_USUARIO/grupo1-so:1.0
           imagePullPolicy: IfNotPresent
-          command: ["sleep", "infinity"]
+          # Se hereda el CMD del Dockerfile para que el contenedor siga activo
+          # y escriba logs que puedan consultarse con kubectl logs.
           resources:
             requests:
               cpu: 100m
