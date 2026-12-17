@@ -346,3 +346,18 @@ scripts/
 ## Declaración de uso de IA
 
 Se utilizó una herramienta de IA como apoyo para organizar la documentación y proponer ejemplos de comandos y scripts. El equipo debe revisar, comprender y adaptar el material, ejecutar las pruebas en sus propias máquinas, registrar errores y soluciones, y producir de manera auténtica las capturas y el video. La IA no sustituye las evidencias ni la participación individual.
+
+
+## Página web y video
+
+- [Abrir la página Sprint M.D. 2 en GitHub Pages](index.html).
+- [Guion de grabación continua de cuatro minutos](guion-video.md).
+- [Script gráfico Bash para Kubuntu](../scripts/resumen-sistema.sh).
+- [Script de consola Bash para Debian](../scripts/contar-archivos.sh).
+- [Evidencias fotográficas iniciales](evidencias/README.md).
+
+El reproductor de la página está preparado para el archivo `evidencias/sprint2-video.mp4`. Cuando el video esté grabado, subir ese MP4 a dicha carpeta y comprobar que la página lo reproduce.
+
+## Fecha de recepción indicada para Santander de Quilichao
+
+Cierre ordinario: jueves 10 de diciembre de 2026, 11:55 p. m. La entrega tardía se recibe hasta el jueves 17 de diciembre de 2026, 11:55 p. m., con calificación máxima del 70 %, según las condiciones informadas para el curso.
