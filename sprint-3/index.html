@@ -66,7 +66,7 @@ docker run --rm DOCKERHUB_USUARIO/grupo1-so:1.0 whoami
 date</pre><p><a class="btn" href="README-DockerHub.md">README para Docker Hub</a><span class="small">Sustituir <code>DOCKERHUB_USUARIO</code> por la cuenta pública real.</span></p></section>
 <section class="section" id="kubernetes"><div class="kicker">04 · Kubernetes</div><h2>Minikube, 3 GB y dos réplicas</h2><div class="warning"><b>Memoria de la VM:</b> la configuración que vimos anteriormente mostraba Debian con 2 GB de RAM. Antes de ejecutar Minikube con 3 GB, apaga Debian en VirtualBox y aumenta la RAM asignada a 4096 MB como mínimo. No ejecutes Minikube con sudo.</div><p>Instalar Minikube en el directorio del usuario permite ejecutar el binario sin instalarlo globalmente. El driver Docker requiere que el usuario pueda ejecutar Docker.</p><pre class="code"># Como usuario normal en Debian
 mkdir -p "$HOME/.local/bin"
-curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+curl -LO https://github.com/kubernetes/minikube/releases/latest/download/minikube-linux-amd64
 install -m 0755 minikube-linux-amd64 "$HOME/.local/bin/minikube"
 rm minikube-linux-amd64
 echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$HOME/.bashrc"
