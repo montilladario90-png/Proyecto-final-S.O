@@ -140,7 +140,7 @@ Instalar Minikube en el directorio personal para no necesitar sudo durante su ej
 
 ```bash
 mkdir -p "$HOME/.local/bin"
-curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+curl -LO https://github.com/kubernetes/minikube/releases/latest/download/minikube-linux-amd64
 install -m 0755 minikube-linux-amd64 "$HOME/.local/bin/minikube"
 rm minikube-linux-amd64
 echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$HOME/.bashrc"
