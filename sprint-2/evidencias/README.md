@@ -1,6 +1,6 @@
 # Evidencias fotográficas · Sprint M.D. 2
 
-En esta carpeta estanlas capturas del trabajo de usuarios, grupos, permisos y diagnóstico de servicios realizadas en Debian.
+Esta carpeta reúne 15 capturas originales del proceso de usuarios, grupos, permisos y diagnóstico inicial de servicios en Debian. Se conservan como adjuntos de imagen de GitHub y se muestran con sus dimensiones originales.
 
 <img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 11 34 21 AM" src="https://github.com/user-attachments/assets/4f23b714-baea-40e6-b7e4-d7cf62b36d0f" />
 <img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 11 29 17 AM" src="https://github.com/user-attachments/assets/9c843bcb-f40d-4471-ad94-18bd85c9ee06" />
@@ -17,3 +17,10 @@ En esta carpeta estanlas capturas del trabajo de usuarios, grupos, permisos y di
 <img width="1280" height="960" alt="WhatsApp Image 2026-12-04 at 10 11 28 AM" src="https://github.com/user-attachments/assets/03b4bbdc-f3bf-4b7d-9d09-34d38f97c5be" />
 <img width="1280" height="960" alt="WhatsApp Image 2026-12-04 at 10 06 06 AM" src="https://github.com/user-attachments/assets/5c572a7e-0077-4f0a-8ad4-735df0ba0581" />
 <img width="1280" height="720" alt="WhatsApp Image 2026-12-04 at 11 41 00 AM" src="https://github.com/user-attachments/assets/05e9d204-ea1a-418c-a5d3-4a6c68052ebb" />
+
+
+## Alcance de estas imágenes
+
+Las capturas documentan el proceso de configuración y varios errores encontrados durante las primeras pruebas. Son evidencia parcial de los puntos 1 y 2 y del diagnóstico inicial del punto 3. No sustituyen las ocho capturas finales exigidas por la V11: aún se deben incorporar pruebas finales legibles para usuarios, permisos, firewall, SSH, script gráfico, script de consola, procesos y Docker Engine.
+
+Cada captura final debe mostrar el prompt, los comandos, el resultado y `date`. No alterar ni recortar las fotografías originales.
