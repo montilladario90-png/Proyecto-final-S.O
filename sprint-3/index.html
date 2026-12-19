@@ -53,17 +53,17 @@ docker stop grupo1-prueba
 docker ps -a
 docker rm grupo1-prueba
 date</pre></section>
-<section class="section" id="hub"><div class="kicker">03 · Docker Hub</div><h2>Publicar y recuperar la imagen</h2><ol><li>Crear en Docker Hub un repositorio público llamado <code>grupo1-so</code>.</li><li>Iniciar sesión con un token de acceso, sin guardar credenciales en GitHub.</li><li>Etiquetar, enviar, borrar las referencias locales y descargar de nuevo.</li><li>Publicar el texto de <code>README-DockerHub.md</code> en la descripción del repositorio.</li></ol><pre class="code">docker login -u DOCKERHUB_USUARIO
-docker tag grupo1-so:1.0 DOCKERHUB_USUARIO/grupo1-so:1.0
-docker push DOCKERHUB_USUARIO/grupo1-so:1.0
+<section class="section" id="hub"><div class="kicker">03 · Docker Hub</div><h2>Publicar y recuperar la imagen</h2><ol><li>Crear en Docker Hub un repositorio público llamado <code>grupo1-so</code>.</li><li>Iniciar sesión con un token de acceso, sin guardar credenciales en GitHub.</li><li>Etiquetar, enviar, borrar las referencias locales y descargar de nuevo.</li><li>Publicar el texto de <code>README-DockerHub.md</code> en la descripción del repositorio.</li></ol><pre class="code">docker login -u montilla90
+docker tag grupo1-so:1.0 montilla90/grupo1-so:1.0
+docker push montilla90/grupo1-so:1.0
 
 # Después de detener y eliminar los contenedores que usen esta imagen:
-docker rmi grupo1-so:1.0 DOCKERHUB_USUARIO/grupo1-so:1.0
+docker rmi grupo1-so:1.0 montilla90/grupo1-so:1.0
 docker image ls | grep grupo1-so || true
-docker pull DOCKERHUB_USUARIO/grupo1-so:1.0
-docker image inspect DOCKERHUB_USUARIO/grupo1-so:1.0
-docker run --rm DOCKERHUB_USUARIO/grupo1-so:1.0 whoami
-date</pre><p><a class="btn" href="README-DockerHub.md">README para Docker Hub</a><span class="small">Sustituir <code>DOCKERHUB_USUARIO</code> por la cuenta pública real.</span></p></section>
+docker pull montilla90/grupo1-so:1.0
+docker image inspect montilla90/grupo1-so:1.0
+docker run --rm montilla90/grupo1-so:1.0 whoami
+date</pre><p><a class="btn" href="README-DockerHub.md">README para Docker Hub</a><span class="small">Sustituir <code>montilla90</code> por la cuenta pública real.</span></p></section>
 <section class="section" id="kubernetes"><div class="kicker">04 · Kubernetes</div><h2>Minikube, 3 GB y dos réplicas</h2><div class="warning"><b>Memoria de la VM:</b> la configuración que vimos anteriormente mostraba Debian con 2 GB de RAM. Antes de ejecutar Minikube con 3 GB, apaga Debian en VirtualBox y aumenta la RAM asignada a 4096 MB como mínimo. No ejecutes Minikube con sudo.</div><p>Instalar Minikube en el directorio del usuario permite ejecutar el binario sin instalarlo globalmente. El driver Docker requiere que el usuario pueda ejecutar Docker.</p><pre class="code"># Como usuario normal en Debian
 mkdir -p "$HOME/.local/bin"
 curl -LO https://github.com/kubernetes/minikube/releases/latest/download/minikube-linux-amd64
@@ -80,7 +80,7 @@ minikube start --driver=docker --memory=3072 --cpus=2
 minikube status
 minikube kubectl -- get nodes -o wide
 date</pre><p>Antes de aplicar el YAML, sustituir el usuario de Docker Hub:</p><pre class="code">nano kubernetes/deployment.yaml
-# image: DOCKERHUB_USUARIO/grupo1-so:1.0
+# image: montilla90/grupo1-so:1.0
 
 minikube kubectl -- apply -f kubernetes/deployment.yaml
 minikube kubectl -- get deployments
