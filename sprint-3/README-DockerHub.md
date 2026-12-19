@@ -5,23 +5,23 @@ Imagen pública del Proyecto Final de Sistemas Operativos 750001C — Universida
 ## Imagen y etiqueta
 
 - Imagen base: Ubuntu 24.04 LTS.
-- Etiqueta publicada: `DOCKERHUB_USUARIO/grupo1-so:1.0`.
+- Etiqueta publicada: `montilla90/grupo1-so:1.0`.
 - Herramientas: Git, curl, nano y build-essential (compilador).
 - Usuario predeterminado: `appuser`, cuenta normal sin privilegios de administrador.
 - Proceso principal: registra periódicamente la actividad del contenedor en la salida estándar.
 
-> Reemplazar `DOCKERHUB_USUARIO` por el nombre público de la cuenta Docker Hub antes de publicar esta descripción.
+
 
 ## Descargar
 
 ```bash
-docker pull DOCKERHUB_USUARIO/grupo1-so:1.0
+docker pull montilla90/grupo1-so:1.0
 ```
 
 ## Ejecutar y comprobar
 
 ```bash
-docker run -d --name grupo1-prueba DOCKERHUB_USUARIO/grupo1-so:1.0
+docker run -d --name grupo1-prueba montilla90/grupo1-so:1.0
 docker ps
 docker exec grupo1-prueba whoami
 docker exec grupo1-prueba git --version
