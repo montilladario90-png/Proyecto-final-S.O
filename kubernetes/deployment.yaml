@@ -16,8 +16,8 @@ spec:
     spec:
       containers:
         - name: entorno-so
-          # Reemplazar DOCKERHUB_USUARIO por el usuario real de Docker Hub.
-          image: DOCKERHUB_USUARIO/grupo1-so:1.0
+          # Imagen pública del Grupo 1 en Docker Hub.
+          image: montilla90/grupo1-so:1.0
           imagePullPolicy: IfNotPresent
           # Se hereda el CMD del Dockerfile para que el contenedor siga activo
           # y escriba logs que puedan consultarse con kubectl logs.
